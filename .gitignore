@@ -1,0 +1,7 @@
+data/
+processed_dataset/
+*.keras
+*.h5
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
