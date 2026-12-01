@@ -16,7 +16,7 @@ A convolutional neural network trained on the ASL alphabet image dataset, with a
 
 - Recognises the 26 letters of the ASL alphabet, plus `space` and `del`, from a live webcam.
 - Tracks the hand with MediaPipe, crops it, and classifies the crop with a small CNN.
-- Shows a prediction only when the model is at least 70% confident, and smooths predictions over recent frames.
+- Shows a prediction only when the model is at least 70% confident, and smooths predictions over the last 15 frames.
 
 ## Results
 
@@ -42,7 +42,7 @@ Test accuracy on the held-out split of the dataset: **99.1%** (2,547 images), af
 
 ## Getting started
 
-1. **Install the requirements.** Python 3.10+ and:
+1. **Install the requirements.** Python 3 and:
 
    ```bash
    pip install tensorflow numpy opencv-python mediapipe pillow matplotlib scikit-learn
