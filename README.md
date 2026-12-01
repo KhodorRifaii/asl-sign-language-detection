@@ -39,6 +39,7 @@ Test accuracy on the held-out split of the dataset: **99.1%** (2,547 images), af
 | `preprocess_dataset.py` | Resizes and organises the raw ASL images into `processed_dataset/`, one folder per class. |
 | `SIGN.ipynb` | Trains and evaluates the model, saves `sign_model.keras` and `labels.json`, and runs the webcam demo. |
 | `labels.json` | Class labels written by the training cell. |
+| `sign_model.keras` | The trained model (5 MB), so the webcam demo runs without training. |
 
 ## Getting started
 
@@ -62,9 +63,9 @@ Test accuracy on the held-out split of the dataset: **99.1%** (2,547 images), af
    jupyter notebook SIGN.ipynb
    ```
 
-   Training saves `sign_model.keras` and `labels.json`. The webcam cell loads them and opens your camera. Press `q` to quit.
+   Training saves `sign_model.keras` and `labels.json`. The webcam cell loads them and opens your camera. Press `q` to quit. To try the demo without training, skip the training cells and run only the webcam cell.
 
-The dataset, the processed images and the trained model are not included, to keep the repository small.
+The dataset and the processed images are not included. The trained model `sign_model.keras` is included, so you can run the webcam demo straight away; the notebook will overwrite it if you retrain.
 
 ## How it works
 
